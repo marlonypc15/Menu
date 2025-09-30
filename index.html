@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menú Cubano - Pedido</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Menú Cubano</h1>
+    <div class="controls">
+      <label for="lang">Idioma</label>
+      <select id="lang">
+        <option value="es">Español</option>
+        <option value="de">Deutsch</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section id="menu" class="menu-grid" aria-label="Lista de platos"></section>
+
+    <aside class="cart" aria-label="Carrito">
+      <h2>Tu pedido</h2>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-summary">
+        <div><strong>Total:</strong> <span id="total">€0.00</span></div>
+        <button id="exportCsv">Exportar CSV</button>
+        <button id="copyClipboard">Copiar al portapapeles</button>
+      </div>
+    </aside>
+  </main>
+
+  <template id="dish-template">
+    <article class="dish-card">
+      <h3 class="dish-name"></h3>
+      <p class="dish-desc"></p>
+      <div class="dish-footer">
+        <div class="price"></div>
+        <div>
+          <button class="add-btn">Añadir</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
